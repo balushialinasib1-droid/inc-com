@@ -1,0 +1,79 @@
+@font-face {
+    font-family: 'Vazir';
+    src: url('../fonts/Vazir/Vazir.woff2') format('woff2'),
+         url('../fonts/Vazir/Vazir.woff') format('woff'),
+         url('../fonts/Vazir/Vazir.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.insurance-complementary-frontend {
+    font-family: 'Vazir', Tahoma, sans-serif;
+    direction: rtl;
+}
+
+.insurance-complementary-frontend .dropdown-menu {
+    text-align: right;
+}
+
+.insurance-complementary-frontend .table {
+    font-size: 12px;
+}
+
+.insurance-complementary-frontend .table th {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.insurance-complementary-frontend .table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* استایل برای ردیف‌های مختلف */
+.table-danger {
+    background-color: #f8d7da !important;
+}
+
+.table-warning {
+    background-color: #fff3cd !important;
+}
+
+.table-info {
+    background-color: #cff4fc !important;
+}
+/* استایل‌های گزارشات */
+.report-summary .card {
+    margin-bottom: 0;
+}
+
+.report-summary .card-body h5 {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.report-summary .card-body h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0;
+}
+
+.report-summary .card-body h6 {
+    font-size: 0.8rem;
+    margin-bottom: 0;
+}
+
+/* استایل‌های جدول گزارشات */
+.table-responsive {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+/* استایل‌های Modal */
+.modal-xl {
+    max-width: 1200px;
+}
+
+/* استایل‌های فرم تغییر رمز عبور */
+#passwordError, #passwordSuccess {
+    font-size: 0.9rem;
+}

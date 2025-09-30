@@ -1,0 +1,60 @@
+@font-face {
+    font-family: 'Vazir';
+    src: url('../fonts/Vazir/Vazir.woff2') format('woff2'),
+         url('../fonts/Vazir/Vazir.woff') format('woff'),
+         url('../fonts/Vazir/Vazir.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body.insurance-complementary-page {
+    font-family: 'Vazir', Tahoma, sans-serif; !important;
+    direction: rtl;
+}
+
+.insurance-complementary-container {
+    padding: 20px;
+}
+
+.table th {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.modal-header .btn-close {
+    margin: -0.5rem auto -0.5rem -0.5rem;
+}
+
+.card {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    border: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+.btn {
+    font-family: 'Vazir', Tahoma, sans-serif;
+}
+
+.form-label {
+    font-weight: 500;
+}
+
+.dataTables_wrapper {
+    direction: rtl;
+}
+
+.dataTables_filter {
+    text-align: left !important;
+}
+
+.dataTables_filter input {
+    margin-left: 10px;
+}
+
+.table-danger {
+    background-color: #f8d7da !important;
+}
